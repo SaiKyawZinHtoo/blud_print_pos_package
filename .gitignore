@@ -1,0 +1,19 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+build/
+.idea/
+.vscode/
+*.iml
+
+# Android
+**/local.properties
+**/.gradle/
+**/build/
+
+# iOS / mac
+Pods/
+*.xcworkspace
+.DS_Store
+
